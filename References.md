@@ -42,7 +42,8 @@
 [Socket API in C99](http://spin.atomicobject.com/2014/10/08/c99-api-designated-initializer/)  
 
 ## Scalability, System Design and Distributed Systems
-[Scaling System at MS](http://blog.nullspace.io/scaling-systems-at-ms.html)  
+[Scaling System at MS](http://blog.nullspace.io/scaling-systems-at-ms.html) 
+[Distributed Systems](http://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/)   
 
 
 ## Good Design and SW Engineering Practices

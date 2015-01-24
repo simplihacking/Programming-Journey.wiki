@@ -26,6 +26,7 @@
 
 ## Tools for Productivity
 [CLI](http://cli.learncodethehardway.org/book/)  
+[Diving Into Terminal](https://medium.com/@greybeat/diving-into-terminal-62ff5783cf85)  
 [advice](http://www.sparringmind.com/productivity-science/)  
 #### Emacs
 [Emacs](http://david.rothlis.net/emacs/howtolearn.html)  

@@ -1,6 +1,7 @@
 ## Algorithms
-[Tries](http://benlynn.blogspot.com/2007/04/trees-hash-tables-and-tries_11.html)
+[Tries](http://benlynn.blogspot.com/2007/04/trees-hash-tables-and-tries_11.html)  
 [Dictionary Search](http://ejohn.org/blog/revised-javascript-dictionary-search/)  
+[Spell Checker](http://norvig.com/spell-correct.html)  
 
 ## Programming and Compilers
 [[Compilers]]

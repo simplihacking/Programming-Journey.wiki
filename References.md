@@ -18,8 +18,12 @@
 
 
 ## Tools for Productivity
-[Emacs](http://david.rothlis.net/emacs/howtolearn.html)
-[advice](http://www.sparringmind.com/productivity-science/)
+
+[advice](http://www.sparringmind.com/productivity-science/)  
+### Emacs
+[Emacs](http://david.rothlis.net/emacs/howtolearn.html)  
+[Emacs Tutorial](https://tuhdo.github.io/emacs-tutor.html)  
+
 ### Bash
 [Bourne Shell](http://www.computerworld.com.au/article/279011/a-z_programming_languages_bourne_shell_sh/)  
 [Bash Guide](http://mywiki.wooledge.org/BashGuide)  

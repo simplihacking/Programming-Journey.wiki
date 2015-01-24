@@ -12,4 +12,6 @@
 
 
 ## Good Design and SW Engineering Practices
-[[On Design]]
+
+## Good Advice - Follow this
+[[Advice]]

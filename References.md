@@ -41,7 +41,9 @@
 [Bash Guide](http://mywiki.wooledge.org/BashGuide)  
 [Bash Tutorial](http://www.panix.com/~elflord/unix/bash-tute.html)
 [Original Bourne Shell](http://steve-parker.org/sh/bourne.shtml)  
-[Nice Example](http://robots.thoughtbot.com/the-unix-shells-humble-if)      
+[Nice Example](http://robots.thoughtbot.com/the-unix-shells-humble-if)  
+[Better Bash](http://robertmuth.blogspot.it/2012/08/better-bash-scripting-in-15-minutes.html)   
+  
 
 ## Networking
 [Socket API in C99](http://spin.atomicobject.com/2014/10/08/c99-api-designated-initializer/)  

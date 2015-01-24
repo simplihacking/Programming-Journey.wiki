@@ -19,6 +19,7 @@
 
 ## Operating Systems
 [Computer System Design](http://ocw.mit.edu/resources/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/online-textbook/readings_open_5_0.pdf)
+[User-kernel Space Interface](http://people.ee.ethz.ch/~arkeller/linux/kernel_user_space_howto.html)  
 
 
 ##Debugging

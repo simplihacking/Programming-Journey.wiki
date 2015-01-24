@@ -58,6 +58,9 @@ Short and Clean C Code:
 [femtolisp](https://github.com/JeffBezanson/femtolisp) 
 [SW Design and Programming - Erlang](http://www.erlang.org/download/armstrong_thesis_2003.pdf) 
 
+
+## Testing
+[Seven Principles](http://se.ethz.ch/~meyer/publications/testing/principles.pdf)  
 ## Programming Talks
 ### Rich Hickey
 [Hammock Driven Development](https://www.youtube.com/watch?v=f84n5oFoZBc)  

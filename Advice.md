@@ -60,3 +60,22 @@ variants, and what happens if you ``perturb'' it one way or another.
 - Mihir Bellare
 
 ##From ACL2
+Let us first answer a different question. How long does it take for a
+novice to become an effective C programmer?  (Substitute for “C” your
+favorite programming language.) It takes weeks or months to learn the
+language but months or years to become a good programmer. The long
+learning curve is not due to the complexity of the programming
+language but to the complexity of the whole enterprise of
+programming. Shallow issues, like syntax and basic data structures,
+are easy to learn and allow you to write useful programs. Deep
+skills—like system decomposition, proper design of the interfaces
+between modules, and recognizing when to let efficiency impact clarity
+or vice-versa—take much longer to master. Once deep skills are
+learned, they carry over almost intact to other languages and other
+projects. Learning to be a good programmer need not require using a
+computer to run your programs. The deep skills can be learned from
+disciplined reflection and analysis. But writing your programs in an
+implemented language and running them is rewarding, it often
+highlights details or even methodological errors that might not have
+been noticed otherwise, and, mainly, it gives you the opportunity to
+practice.

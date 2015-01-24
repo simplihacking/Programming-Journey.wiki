@@ -29,6 +29,9 @@
 [CLI](http://cli.learncodethehardway.org/book/)  
 [Diving Into Terminal](https://medium.com/@greybeat/diving-into-terminal-62ff5783cf85)  
 [advice](http://www.sparringmind.com/productivity-science/)  
+
+#### Sed And Awk
+[Awk](http://ferd.ca/awk-in-20-minutes.html)  
 #### Emacs
 [Emacs](http://david.rothlis.net/emacs/howtolearn.html)  
 [Emacs Tutorial](https://tuhdo.github.io/emacs-tutor.html)  

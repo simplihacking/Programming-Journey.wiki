@@ -19,5 +19,5 @@ Organizing content I have on Python and new things I am learning in Python. Some
 [[References]]
 
 ## Programming Concepts
-[[Concepts]]
-[[C++ Concepts]]
+[[Concepts]]  
+[[C++ Concepts]]  

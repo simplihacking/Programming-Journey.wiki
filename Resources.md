@@ -18,6 +18,6 @@ Organizing content I have on Python and new things I am learning in Python. Some
 ## Awesome References
 [[References]]
 
-## Programming Concepts
+## Programming and CS Concepts
 [[Concepts]]  
 [[C plus plus Concepts]]  

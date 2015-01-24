@@ -47,7 +47,8 @@ Link to what people think are masterful designs to be read and studied.
 [programing design](http://www.reddit.com/r/programming/comments/26dyh/ask_reddit_whats_the_most_beautiful_piece_of)  
 [[Good API Design]]  
 Short and Clean C Code:  
-[femtolisp](https://github.com/JeffBezanson/femtolisp)  
+[femtolisp](https://github.com/JeffBezanson/femtolisp) 
+[SW Design and Programming - Erlang](http://www.erlang.org/download/armstrong_thesis_2003.pdf) 
 
 ## Programming Talks
 ### Rich Hickey

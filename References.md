@@ -1,6 +1,8 @@
 ## Programming Languages and Compilers
 [[Compilers]]
 
+[CS Essentials](http://matt.might.net/articles/what-cs-majors-should-know/)
+
 
 ## Operating Systems
 

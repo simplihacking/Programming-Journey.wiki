@@ -6,10 +6,10 @@
 ## Programming and Compilers
 [[Compilers]]
 
-[CS Essentials](http://matt.might.net/articles/what-cs-majors-should-know/)
-[Implement Programming Language](http://matt.might.net/articles/implementing-a-programming-language/)
-[Bug Free Programming](http://benlynn.blogspot.com/2007/04/trees-hash-tables-and-tries_11.html)
-[Thinking Clearly](http://stephenibaraki.com/acm/interviews/v0414/leslie_lamport_acm.html)  
+[CS Essentials](http://matt.might.net/articles/what-cs-majors-should-know/)  
+[Implement Programming Language](http://matt.might.net/articles/implementing-a-programming-language/)  
+[Bug Free Programming](http://benlynn.blogspot.com/2007/04/trees-hash-tables-and-tries_11.html)  
+[Thinking Clearly](http://stephenibaraki.com/acm/interviews/v0414/leslie_lamport_acm.html)    
 
 
 ## Operating Systems

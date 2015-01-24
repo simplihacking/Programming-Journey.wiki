@@ -26,3 +26,6 @@ I recognize this is largely a matter of style. Some people insist on
 line-by-line tool-driven debugging for everything. But I now believe
 that thinking—without looking at the code—is the best debugging tool
 of all, because it leads to better software.
+
+### Systems Debugging
+[C](http://sysadvent.blogspot.co.uk/2014/12/day-6-debugging-for-systems-engineers.html?m=1)

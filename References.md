@@ -34,6 +34,7 @@ Link to what people think are masterful designs to be read and studied.
 
 ## Interview Tips
 [Tips](http://programmers.stackexchange.com/questions/93384/how-can-i-really-wow-an-employer-at-an-interview/93395#93395)  
+[Steve Hanov](http://stevehanov.ca/blog/index.php?id=106)    
 
 ## Good Advice - Follow this
 [[Advice]]

@@ -20,4 +20,4 @@ Organizing content I have on Python and new things I am learning in Python. Some
 
 ## Programming Concepts
 [[Concepts]]  
-[[C++ Concepts]]  
+[[C plus plus Concepts]]  

@@ -3,7 +3,7 @@ Welcome to the Programming-Journey wiki!
 ## Background
 Organizing content I have on Python and new things I am learning in Python. Some topics I would like to write about:
 
-1. Language Semantics like Type System,
+1. Language Semantics like Type System
 2. Python 2 vs Python 3.
 3. Intermediate to Advanced concepts
 4. Object Oriented Programming 

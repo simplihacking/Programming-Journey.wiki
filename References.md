@@ -38,6 +38,10 @@ Link to what people think are masterful designs to be read and studied.
 Short and Clean C Code:  
 [femtolisp](https://github.com/JeffBezanson/femtolisp)  
 
+## Programming Talks
+### Rich Hickey
+[Hammock Driven Development](https://www.youtube.com/watch?v=f84n5oFoZBc)  
+[Programming Design](http://www.infoq.com/presentations/Design-Composition-Performance)  
 
 ## Interview resources
 [Tips](http://programmers.stackexchange.com/questions/93384/how-can-i-really-wow-an-employer-at-an-interview/93395#93395)  

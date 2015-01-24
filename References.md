@@ -26,6 +26,10 @@ Link to what people think are masterful designs to be read and studied.
 [programing design](http://www.reddit.com/r/programming/comments/26dyh/ask_reddit_whats_the_most_beautiful_piece_of)  
 [[Good API Design]]
 
+
+## Interview Tips
+[Tips](http://programmers.stackexchange.com/questions/93384/how-can-i-really-wow-an-employer-at-an-interview/93395#93395)  
+
 ## Good Advice - Follow this
 [[Advice]]
 

@@ -3,6 +3,8 @@
 
 [CS Essentials](http://matt.might.net/articles/what-cs-majors-should-know/)
 
+[Implement Programming Language](http://matt.might.net/articles/implementing-a-programming-language/)
+
 
 ## Operating Systems
 

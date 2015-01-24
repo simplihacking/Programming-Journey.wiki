@@ -25,13 +25,13 @@
 [[Debugging]]
 
 ## Tools for Productivity
-
+[CLI](http://cli.learncodethehardway.org/book/)  
 [advice](http://www.sparringmind.com/productivity-science/)  
-### Emacs
+#### Emacs
 [Emacs](http://david.rothlis.net/emacs/howtolearn.html)  
 [Emacs Tutorial](https://tuhdo.github.io/emacs-tutor.html)  
 
-### Bash
+#### Bash
 [Bourne Shell](http://www.computerworld.com.au/article/279011/a-z_programming_languages_bourne_shell_sh/)  
 [Bash Guide](http://mywiki.wooledge.org/BashGuide)  
 [Bash Tutorial](http://www.panix.com/~elflord/unix/bash-tute.html)

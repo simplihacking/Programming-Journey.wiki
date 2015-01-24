@@ -5,7 +5,8 @@
 [Linked List](http://cslibrary.stanford.edu/103/)  
 
 ##Small Projects
-[Practice Projects](https://lobste.rs/s/ygyu8h/what_are_good_small_practice_projects_every_programmer_needs_to_do/comments/1uxbpc#c_1uxbpc) 
+[Practice Projects](https://lobste.rs/s/ygyu8h/what_are_good_small_practice_projects_every_programmer_needs_to_do/comments/1uxbpc#c_1uxbpc)
+[more projects](http://nedbatchelder.com/text/kindling.html)   
 
 ## Programming and Compilers
 [[Compilers]]

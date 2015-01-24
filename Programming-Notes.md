@@ -14,3 +14,6 @@ Organizing content I have on Python and new things I am learning in Python. Some
 9. Framework like Flask or Django.(Can point to existing great resources)
 10. Tech Talks
 11. Cloud Computing concepts using OpenStack as a reference architecture.
+12. Debugging  
+    [[Debugging]]
+

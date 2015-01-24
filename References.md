@@ -33,10 +33,18 @@ Link to what people think are masterful designs to be read and studied.
 [[Good API Design]]
 
 
-## Interview Tips
+## Interview resources
 [Tips](http://programmers.stackexchange.com/questions/93384/how-can-i-really-wow-an-employer-at-an-interview/93395#93395)  
-[Steve Hanov](http://stevehanov.ca/blog/index.php?id=106)
-[Interviews](http://maxnoy.com/interviews.html)      
+[Steve Hanov](http://stevehanov.ca/blog/index.php?id=106)  
+[Interviews](http://maxnoy.com/interviews.html)  
+
+### Java/C++ Knowledge
+[entry level questions](http://javarevisited.blogspot.com/2011/06/top-programming-interview-questions.html)  
+
+### Quora
+[Best Programming Interview Questions](https://www.quora.com/What-are-the-best-programming-interview-questions-youve-ever-asked-or-been-asked)  
+[Interview-Prep Last days](http://www.quora.com/What-are-the-best-ways-to-prepare-for-a-technical-programming-interview-in-the-last-days-leading-up-to-it)   
+      
 
 ## Good Advice - Follow this
 [[Advice]]

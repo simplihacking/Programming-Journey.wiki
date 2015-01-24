@@ -10,6 +10,7 @@
 
 
 ## Operating Systems
+[Computer System DesignMIT](http://ocw.mit.edu/resources/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/online-textbook/readings_open_5_0.pdf)
 
 
 ## Tools for Productivity

@@ -15,6 +15,7 @@
 
 ## Tools for Productivity
 [Emacs](http://david.rothlis.net/emacs/howtolearn.html)
+[advice](http://www.sparringmind.com/productivity-science/)
 
 
 ## Scalability, System Design and Distributed Systems

@@ -59,6 +59,7 @@ Short and Clean C Code:
 [Programming Design](http://www.infoq.com/presentations/Design-Composition-Performance)  
 
 ## Interview resources
+[Learning DS and Algos](http://www.quora.com/How-do-I-learn-Data-Structures-and-Algorithms-2)  
 [Tips](http://programmers.stackexchange.com/questions/93384/how-can-i-really-wow-an-employer-at-an-interview/93395#93395)  
 [Steve Hanov](http://stevehanov.ca/blog/index.php?id=106)  
 [Interviews](http://maxnoy.com/interviews.html)  

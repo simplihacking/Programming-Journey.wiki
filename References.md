@@ -22,11 +22,11 @@
 ### Bash
 [Bourne Shell](http://www.computerworld.com.au/article/279011/a-z_programming_languages_bourne_shell_sh/)  
 [Bash Guide](http://mywiki.wooledge.org/BashGuide)  
-[Bash Tutorial](http://www.panix.com/~elflord/unix/bash-tute.html)  
+[Bash Tutorial](http://www.panix.com/~elflord/unix/bash-tute.html)
+[Original Bourne Shell](http://steve-parker.org/sh/bourne.shtml)    
 
 
 ## Scalability, System Design and Distributed Systems
-
 
 
 ## Good Design and SW Engineering Practices

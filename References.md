@@ -53,6 +53,7 @@
 [Scaling System at MS](http://blog.nullspace.io/scaling-systems-at-ms.html) 
 [Distributed Systems](http://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/)  
 [Distributed Systems Checklist](http://monkey.org/~marius/checklist.pdf)  
+[CLI faster than Hadoop](http://aadrake.com/command-line-tools-can-be-235x-faster-than-your-hadoop-cluster.html)    
 
 
 ## Good Design and SW Engineering Practices

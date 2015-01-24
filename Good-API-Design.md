@@ -4,3 +4,7 @@ An abstract data type gives rise to a set of logical values, and an API is compl
 A terrible API is incomplete and exposes its representation. A bad API is complete, but exposes its representation, or protects its representation at the cost of incompleteness. In one case you can accidentally develop dependencies on the rep, and in the other there will be things you want to do that you can't. A decent API is complete and does not expose its representation. There are very few of these.
 
 A great API is complete, protects its representation, is very small, and does not make anything more expensive than it has to be. Great APIs may be mythical. :)
+
+### Joshua Bloch
+[Slides](http://www.infoq.com/articles/API-Design-Joshua-Bloch)
+[Video](http://www.youtube.com/watch?v=heh4OeB9A-c)

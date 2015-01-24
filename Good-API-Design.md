@@ -6,5 +6,5 @@ A terrible API is incomplete and exposes its representation. A bad API is comple
 A great API is complete, protects its representation, is very small, and does not make anything more expensive than it has to be. Great APIs may be mythical. :)
 
 ### Joshua Bloch
-[Slides](http://www.infoq.com/articles/API-Design-Joshua-Bloch)
-[Video](http://www.youtube.com/watch?v=heh4OeB9A-c)
+[Slides](http://www.infoq.com/articles/API-Design-Joshua-Bloch)  
+[Video](http://www.youtube.com/watch?v=heh4OeB9A-c)  

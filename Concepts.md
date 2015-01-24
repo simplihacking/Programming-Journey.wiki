@@ -8,3 +8,6 @@ scalable code can mean different things depending on context. but the most impor
 
 ### Difference between Shell and Terminal
 [Link](http://www.quora.com/Unix/Why-use-xterm-if-you-already-have-a-shell/answer/Paul-Reiber)  
+
+### Memory Management
+[malloc](http://danluu.com/malloc-tutorial/)

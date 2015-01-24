@@ -63,3 +63,4 @@ Short and Clean C Code:
 
 ## Motivation
 [Creative Work](https://terrytao.files.wordpress.com/2013/12/kmba-ira-glass-quote1.jpeg)
+[[Inspiration]]

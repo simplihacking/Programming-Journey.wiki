@@ -58,3 +58,5 @@ beyond the immediate. It means knowing not just what is the item in
 question, but how it fits into a larger context, what are its
 variants, and what happens if you ``perturb'' it one way or another.
 - Mihir Bellare
+
+##From ACL2

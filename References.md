@@ -19,6 +19,10 @@
 ## Tools for Productivity
 [Emacs](http://david.rothlis.net/emacs/howtolearn.html)
 [advice](http://www.sparringmind.com/productivity-science/)
+### Bash
+[Bourne Shell](http://www.computerworld.com.au/article/279011/a-z_programming_languages_bourne_shell_sh/)  
+[Bash Guide](http://mywiki.wooledge.org/BashGuide)  
+[Bash Tutorial](http://www.panix.com/~elflord/unix/bash-tute.html)  
 
 
 ## Scalability, System Design and Distributed Systems

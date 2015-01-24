@@ -31,6 +31,8 @@ type speed with value 1.25
 
 Similarly for Acceleration.
 
+## C
+[C Build Process](http://nethack4.org/blog/building-c.html)  
 
 ##Other References
 [C++ Idioms](http://en.wikibooks.org/wiki/More_C++_Idioms)  

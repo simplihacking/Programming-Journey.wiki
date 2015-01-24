@@ -40,7 +40,8 @@
 [Bourne Shell](http://www.computerworld.com.au/article/279011/a-z_programming_languages_bourne_shell_sh/)  
 [Bash Guide](http://mywiki.wooledge.org/BashGuide)  
 [Bash Tutorial](http://www.panix.com/~elflord/unix/bash-tute.html)
-[Original Bourne Shell](http://steve-parker.org/sh/bourne.shtml)    
+[Original Bourne Shell](http://steve-parker.org/sh/bourne.shtml)  
+[Nice Example](http://robots.thoughtbot.com/the-unix-shells-humble-if)      
 
 ## Networking
 [Socket API in C99](http://spin.atomicobject.com/2014/10/08/c99-api-designated-initializer/)  

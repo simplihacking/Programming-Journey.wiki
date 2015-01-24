@@ -32,4 +32,6 @@ type speed with value 1.25
 Similarly for Acceleration.
 
 
+##Other References
+[C++ Idioms](http://en.wikibooks.org/wiki/More_C++_Idioms)  
 

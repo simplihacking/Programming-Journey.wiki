@@ -22,8 +22,6 @@
 [User-kernel Space Interface](http://people.ee.ethz.ch/~arkeller/linux/kernel_user_space_howto.html)  
 [Writing OS for X86](http://littleosbook.github.io/book.pdf)  
   
-
-
 ##Debugging
 [[Debugging]]
 
@@ -46,7 +44,8 @@
 
 ## Scalability, System Design and Distributed Systems
 [Scaling System at MS](http://blog.nullspace.io/scaling-systems-at-ms.html) 
-[Distributed Systems](http://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/)   
+[Distributed Systems](http://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/)  
+[Distributed Systems Checklist](http://monkey.org/~marius/checklist.pdf)  
 
 
 ## Good Design and SW Engineering Practices

@@ -15,3 +15,5 @@ Organizing content I have on Python and new things I am learning in Python. Some
 10. Tech Talks
 11. Cloud Computing concepts using OpenStack as a reference architecture.
 
+## Awesome References
+[[References]]

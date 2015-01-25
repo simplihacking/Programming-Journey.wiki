@@ -53,7 +53,6 @@
 [Nice Example](http://robots.thoughtbot.com/the-unix-shells-humble-if)  
 [Better Bash](http://robertmuth.blogspot.it/2012/08/better-bash-scripting-in-15-minutes.html)   
   
-
 ## Networking
 [Socket API in C99](http://spin.atomicobject.com/2014/10/08/c99-api-designated-initializer/)  
 
@@ -62,7 +61,6 @@
 [Distributed Systems](http://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/)  
 [Distributed Systems Checklist](http://monkey.org/~marius/checklist.pdf)  
 [CLI faster than Hadoop](http://aadrake.com/command-line-tools-can-be-235x-faster-than-your-hadoop-cluster.html)    
-
 
 ## Good Design and SW Engineering Practices
 [[On Design]]  
@@ -73,7 +71,6 @@ Link to what people think are masterful designs to be read and studied.
 Short and Clean C Code:  
 [femtolisp](https://github.com/JeffBezanson/femtolisp) 
 [SW Design and Programming - Erlang](http://www.erlang.org/download/armstrong_thesis_2003.pdf) 
-
 
 ## Testing
 [Seven Principles](http://se.ethz.ch/~meyer/publications/testing/principles.pdf)  
@@ -93,10 +90,9 @@ Short and Clean C Code:
 
 ### Quora
 [Best Programming Interview Questions](https://www.quora.com/What-are-the-best-programming-interview-questions-youve-ever-asked-or-been-asked)  
-[Interview-Prep Last days](http://www.quora.com/What-are-the-best-ways-to-prepare-for-a-technical-programming-interview-in-the-last-days-leading-up-to-it) 
-[Interview-Questions SW](http://www.quora.com/Whats-the-best-way-to-prepare-for-a-software-engineering-job-interview)    
+[Interview-Prep Last days](http://www.quora.com/What-are-the-best-ways-to-prepare-for-a-technical-programming-interview-in-the-last-days-leading-up-to-it)   
+[Interview-Questions SW](http://www.quora.com/Whats-the-best-way-to-prepare-for-a-software-engineering-job-interview)     
       
-
 ## Good Advice - Follow this
 [[Advice]]
 

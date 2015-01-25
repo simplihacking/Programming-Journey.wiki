@@ -90,7 +90,7 @@ Short and Clean C Code:
 
 ### Quora
 [Best Programming Interview Questions](https://www.quora.com/What-are-the-best-programming-interview-questions-youve-ever-asked-or-been-asked)  
-[Interview-Prep Last days](http://www.quora.com/What-are-the-best-ways-to-prepare-for-a-technical-programming-interview-in-the-last-days-leading-up-to-it)   
+[Interview-Prep Last days](http://www.quora.com/What-are-the-best-ways-to-prepare-for-a-technical-programming-interview-in-the-last-days-leading-up-to-it)     
 [Interview-Questions SW](http://www.quora.com/Whats-the-best-way-to-prepare-for-a-software-engineering-job-interview)     
       
 ## Good Advice - Follow this

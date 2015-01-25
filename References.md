@@ -84,9 +84,9 @@ Short and Clean C Code:
 
 ## Interview resources
 [Learning DS and Algos](http://www.quora.com/How-do-I-learn-Data-Structures-and-Algorithms-2)  
-[Tips](http://programmers.stackexchange.com/questions/93384/how-can-i-really-wow-an-employer-at-an-interview/93395#93395)  
-[Steve Hanov](http://stevehanov.ca/blog/index.php?id=106)  
-[Interviews](http://maxnoy.com/interviews.html)  
+[Tips](http://programmers.stackexchange.com/questions/93384/how-can-i-really-wow-an-employer-at-an-interview/93395#93395)    
+[Steve Hanov](http://stevehanov.ca/blog/index.php?id=106)    
+[Interviews](http://maxnoy.com/interviews.html)   
 
 ### Java/C++ Knowledge
 [entry level questions](http://javarevisited.blogspot.com/2011/06/top-programming-interview-questions.html)  

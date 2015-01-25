@@ -5,7 +5,7 @@
 [Linked List](http://cslibrary.stanford.edu/103/)  
 
 ##Small Projects
-[Practice Projects](https://lobste.rs/s/ygyu8h/what_are_good_small_practice_projects_every_programmer_needs_to_do/comments/1uxbpc#c_1uxbpc)
+[Practice Projects](https://lobste.rs/s/ygyu8h/what_are_good_small_practice_projects_every_programmer_needs_to_do/comments/1uxbpc#c_1uxbpc)  
 [more projects](http://nedbatchelder.com/text/kindling.html)   
 
 ## Programming and Compilers
@@ -19,13 +19,13 @@
 
 
 ## Operating Systems
-[Computer System Design](http://ocw.mit.edu/resources/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/online-textbook/readings_open_5_0.pdf)
+[Computer System Design](http://ocw.mit.edu/resources/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/online-textbook/readings_open_5_0.pdf)  
 [User-kernel Space Interface](http://people.ee.ethz.ch/~arkeller/linux/kernel_user_space_howto.html)  
 [Writing OS for X86](http://littleosbook.github.io/book.pdf)  
 [Application Execution in OS X](http://0xfe.blogspot.com/2006/03/how-os-x-executes-applications.html)  
   
 ##Debugging
-[[Debugging]]
+[[Debugging]]  
 
 ## Tools for Productivity
 [CLI](http://cli.learncodethehardway.org/book/)  

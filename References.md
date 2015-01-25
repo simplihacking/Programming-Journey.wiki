@@ -13,9 +13,9 @@
 [CS Essentials](http://matt.might.net/articles/what-cs-majors-should-know/)  
 [Good Naming](http://www.cs.northwestern.edu/academics/courses/325/readings/names.php)  
 [Implement Programming Language](http://matt.might.net/articles/implementing-a-programming-language/)  
-[Bug Free Programming](http://benlynn.blogspot.com/2007/04/trees-hash-tables-and-tries_11.html)  
-[Thinking Clearly](http://stephenibaraki.com/acm/interviews/v0414/leslie_lamport_acm.html)
-[Writing Less Comments](http://codeutopia.net/blog/2014/12/01/how-to-make-your-code-self-documenting/)    
+[Bug Free Programming](http://benlynn.blogspot.com/2007/04/trees-hash-tables-and-tries_11.html)    
+[Thinking Clearly](http://stephenibaraki.com/acm/interviews/v0414/leslie_lamport_acm.html) 
+[Writing Less Comments](http://codeutopia.net/blog/2014/12/01/how-to-make-your-code-self-documenting/)      
 
 ## Language Specific
 ###Python

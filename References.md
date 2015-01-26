@@ -21,6 +21,8 @@
 ###Python
 [Crashing into Python](http://stephensugden.com/crash_into_python/)  
 [[Basics]]
+Be familiar with atleast first 5 pages on the topics. Very informative.  
+[Python StackOverflow essentials](http://stackoverflow.com/questions/tagged/python)  
 
 ###Java
 

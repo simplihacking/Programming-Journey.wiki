@@ -20,6 +20,7 @@
 ## Language Specific
 ###Python
 [Crashing into Python](http://stephensugden.com/crash_into_python/)
+[Basics]
 
 ###Java
 

@@ -22,3 +22,6 @@ Organizing content I have on Python and new things I am learning in Python. Some
 [[Concepts]]  
 [[C plus plus Concepts]]  
 
+## Cloud Computing
+[[Cloud related]]
+

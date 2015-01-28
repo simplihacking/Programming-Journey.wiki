@@ -81,7 +81,7 @@ Short and Clean C Code:
 
 ## Testing
 [Seven Principles](http://se.ethz.ch/~meyer/publications/testing/principles.pdf)  
-[[Python Testing]]
+[[Python Testing]]  
 [Unittesting reference](http://www.voidspace.org.uk/python/articles/introduction-to-unittest.shtml#duck-typing-and-mock-objects)  
 [Test Driven Development](http://www.openp2p.com/pub/a/python/2004/12/02/tdd_pyunit.html)  
 

@@ -7,3 +7,7 @@
 ## Good Source code
 
 ## Python Libraries
+
+
+## Other Resources
+[Python Hackers](http://pythonhackers.com/top-python-contributors-developers)  

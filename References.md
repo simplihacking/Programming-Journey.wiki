@@ -19,7 +19,8 @@
 
 ## Functional Programming
 [SICP Interactive](http://xuanji.appspot.com/isicp/)   
-[HTDP 2e](http://www.ccs.neu.edu/home/matthias/HtDP2e/)          
+[HTDP 2e](http://www.ccs.neu.edu/home/matthias/HtDP2e/)  
+[Modular Systems using Clojure](http://modularity.org/)          
 
 ## Language Specific
 ###Python

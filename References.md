@@ -18,8 +18,8 @@
 [Writing Less Comments](http://codeutopia.net/blog/2014/12/01/how-to-make-your-code-self-documenting/) 
 
 ## Functional Programming
-[SICP Interactive](http://xuanji.appspot.com/isicp/) 
-[HTDP 2e](http://www.ccs.neu.edu/home/matthias/HtDP2e/)        
+[SICP Interactive](http://xuanji.appspot.com/isicp/)   
+[HTDP 2e](http://www.ccs.neu.edu/home/matthias/HtDP2e/)          
 
 ## Language Specific
 ###Python

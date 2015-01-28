@@ -26,7 +26,8 @@
 [[Basics]]  
 Be familiar with atleast first 5 pages on the topics. Very informative.  
 [Python StackOverflow essentials](http://stackoverflow.com/questions/tagged/python)   
-[[Python Interview Prep]]   
+[[Python Interview Prep]] 
+[[Python Resources]]    
 
 ###Java
 

@@ -18,6 +18,7 @@
 [Writing Less Comments](http://codeutopia.net/blog/2014/12/01/how-to-make-your-code-self-documenting/) 
 
 ## Functional Programming
+[Why and How SICP](http://hackerretreat.com/why-how-start-sicp/)  
 [SICP Interactive](http://xuanji.appspot.com/isicp/)   
 [HTDP 2e](http://www.ccs.neu.edu/home/matthias/HtDP2e/)  
 [Modular Systems using Clojure](http://modularity.org/)          

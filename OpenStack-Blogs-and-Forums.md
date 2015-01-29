@@ -3,6 +3,7 @@
 [OpenStack SuperUser](http://superuser.openstack.org/)  
 [Michael Still](http://www.stillhq.com/)  
 [Oracle Blog](https://blogs.oracle.com/openstack/)  
+[Year in OpenStack](http://opensource.com/business/15/1/openstack-year-in-review)    
 
 
 ## OpenStack Networking blogs

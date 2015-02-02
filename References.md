@@ -69,7 +69,7 @@ Be familiar with atleast first 5 pages on the topics. Very informative.
 [Socket API in C99](http://spin.atomicobject.com/2014/10/08/c99-api-designated-initializer/)  
 
 ## Scalability, System Design and Distributed Systems
-[Scaling System at MS](http://blog.nullspace.io/scaling-systems-at-ms.html) 
+[Scaling System at MS](http://blog.nullspace.io/scaling-systems-at-ms.html)   
 [Distributed Systems](http://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/)  
 [Distributed Systems Checklist](http://monkey.org/~marius/checklist.pdf)  
 [CLI faster than Hadoop](http://aadrake.com/command-line-tools-can-be-235x-faster-than-your-hadoop-cluster.html)    

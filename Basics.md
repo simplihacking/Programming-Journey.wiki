@@ -4,5 +4,7 @@ Print elements of a list on the same line
          print item, #Python 2
          print (item, end= "") #Python 3
 
+Read a file into memory as a string
+
 
      

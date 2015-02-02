@@ -99,9 +99,9 @@ Short and Clean C Code:
 [Learning DS and Algos](http://www.quora.com/How-do-I-learn-Data-Structures-and-Algorithms-2)  
 [Tips](http://programmers.stackexchange.com/questions/93384/how-can-i-really-wow-an-employer-at-an-interview/93395#93395)    
 [Steve Hanov](http://stevehanov.ca/blog/index.php?id=106)    
-[Interviews](http://maxnoy.com/interviews.html) 
+[Interviews](http://maxnoy.com/interviews.html)   
 [Database SQL](http://www.programmerinterview.com/index.php/database-sql/practice-interview-question-1/)  
-[DB concepts](http://www.dwbiconcepts.com/tutorial/24-interview-questions/190-top-20-sql-interview-questions-with-answers.html)    
+[DB concepts](http://www.dwbiconcepts.com/tutorial/24-interview-questions/190-top-20-sql-interview-questions-with-answers.html)  
 
 ### Java/C++ Knowledge
 [entry level questions](http://javarevisited.blogspot.com/2011/06/top-programming-interview-questions.html)  

@@ -8,6 +8,9 @@
 
 ## Python Libraries
 
+## Python Blogs
+[ionelmc](http://blog.ionelmc.ro/)
+
 
 ## Other Resources
 [Python Hackers](http://pythonhackers.com/top-python-contributors-developers)  

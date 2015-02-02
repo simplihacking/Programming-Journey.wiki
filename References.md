@@ -35,6 +35,7 @@ Be familiar with atleast first 5 pages on the topics. Very informative.
 ###Java
 
 ###C and C plus
+
 ## Operating Systems
 [Computer System Design](http://ocw.mit.edu/resources/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/online-textbook/readings_open_5_0.pdf)  
 [User-kernel Space Interface](http://people.ee.ethz.ch/~arkeller/linux/kernel_user_space_howto.html)  
@@ -98,7 +99,9 @@ Short and Clean C Code:
 [Learning DS and Algos](http://www.quora.com/How-do-I-learn-Data-Structures-and-Algorithms-2)  
 [Tips](http://programmers.stackexchange.com/questions/93384/how-can-i-really-wow-an-employer-at-an-interview/93395#93395)    
 [Steve Hanov](http://stevehanov.ca/blog/index.php?id=106)    
-[Interviews](http://maxnoy.com/interviews.html)   
+[Interviews](http://maxnoy.com/interviews.html) 
+[Database SQL](http://www.programmerinterview.com/index.php/database-sql/practice-interview-question-1/)  
+[DB concepts](http://www.dwbiconcepts.com/tutorial/24-interview-questions/190-top-20-sql-interview-questions-with-answers.html)    
 
 ### Java/C++ Knowledge
 [entry level questions](http://javarevisited.blogspot.com/2011/06/top-programming-interview-questions.html)  

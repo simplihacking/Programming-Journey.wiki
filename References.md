@@ -106,6 +106,10 @@ Short and Clean C Code:
 ### Java/C++ Knowledge
 [entry level questions](http://javarevisited.blogspot.com/2011/06/top-programming-interview-questions.html)  
 
+
+### Database
+[install mysql on mac](https://coderwall.com/p/os6woq/uninstall-all-those-broken-versions-of-mysql-and-re-install-it-with-brew-on-mac-mavericks)  
+
 ### Quora
 [Best Programming Interview Questions](https://www.quora.com/What-are-the-best-programming-interview-questions-youve-ever-asked-or-been-asked)  
 [Interview-Prep Last days](http://www.quora.com/What-are-the-best-ways-to-prepare-for-a-technical-programming-interview-in-the-last-days-leading-up-to-it)     

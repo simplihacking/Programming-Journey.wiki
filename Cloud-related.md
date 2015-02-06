@@ -8,3 +8,7 @@
 [[Dev Ops]]  
 
 
+## Installing OpenStack
+[DevStack](http://docs.openstack.org/developer/devstack/)  
+
+
